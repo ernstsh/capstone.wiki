@@ -1,4 +1,4 @@
-### [Week 3](https://github.com/ernstsh/capstone/wiki/Week-3)
+### [Week 3](https://github.com/ernstsh/capstone/wiki/Fall-Week-3)
 ### Week 4
 ### Week 5
 ### Week 6
