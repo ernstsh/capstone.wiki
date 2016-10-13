@@ -6,4 +6,4 @@
 ### Week 8
 ### Week 9
 ### Week 10
-### [return to Updates Page](https://github.com/ernstsh/capstone/wiki/Updates)
+### [Updates](https://github.com/ernstsh/capstone/wiki/Updates)
