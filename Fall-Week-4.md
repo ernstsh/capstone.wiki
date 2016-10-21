@@ -1,3 +1,1 @@
-Shannon Ernst
-Kyle Nichols
-Javier Franco
+### [Javier Franco](https://github.com/ernstsh/capstone/wiki/Javier-Fall-Week-4)
