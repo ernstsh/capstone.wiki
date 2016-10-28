@@ -1,1 +1,3 @@
-Hello 
+This was a slower week, but time was still used to work on the requirements document. I added several of the requirements we discussed last week to the document and later revised the requirements document to add more requirements to fit several of the IEEE formatting sections. There were still some sections I didn't fully understand. I plan on meeting with Dr. Winters to go over some of those sections so we can flesh out our requirements document.
+
+Kyle.
