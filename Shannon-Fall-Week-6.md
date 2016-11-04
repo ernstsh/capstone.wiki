@@ -1,0 +1,1 @@
+This week we updated the requirements document, primarily formatting. We then received a new signature from our client. The Gantt chart was made. Our next steps are to contact the OSU help desk and figure out our infrastructure so that our technical review document can be more accurate. 
