@@ -1,0 +1,1 @@
+This week we did not really do anything. We divided the tasks to research and have begun researching technical options. The tech reviews will be written over the weekend. We still need to contact OSU to see what resources are available. 
