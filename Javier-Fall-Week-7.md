@@ -1,0 +1,1 @@
+This week was a slow week and we assigned each person 3 pieces of the system that they will responsible for. We will be working on our tech review over the weekend and our plan is to have each person's part done by Sunday.  
