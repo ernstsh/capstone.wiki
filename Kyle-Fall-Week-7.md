@@ -1,0 +1,1 @@
+This week I met with my team to allocate the tech review tasks and over the weekend will do the research on tools and solutions for the pieces I have been assigned.
