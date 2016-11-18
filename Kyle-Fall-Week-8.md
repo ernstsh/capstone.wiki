@@ -1,0 +1,3 @@
+Over the weekend I finished the technical review and wrote the abstract for the combined version of all of our group's work.
+
+Our group met and went over the design document and split the product into three basic areas for each group member to be responsible for, the same as the tech review. I will be in charge of managing the database: creating it, administering it, organizing it, and writing the API to interact with it. We got in touch with Oregon State's Information Services desk to request services for STEM Academy. Once I have an idea of what those services will be for STEM Academy, I'll be able to more properly design out the database around those services.
