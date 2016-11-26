@@ -1,0 +1,1 @@
+This week was Thanksgiving. The goal of this week is to complete a draft of the design document by Sunday for our client to view Monday and sign Wednesday. Everyone knows what they need to do. On week 10 we will work on the progress report and film to close out the term. 
