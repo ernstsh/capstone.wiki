@@ -1,0 +1,1 @@
+During week 9 I've been working on the design document. My piece of the document is how the database is managed and interacted with.
