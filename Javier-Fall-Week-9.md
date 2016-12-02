@@ -1,0 +1,1 @@
+For this week I have been working on the design document. The part that was assigned to me was report generation. An issue that I encountered was that I am having a difficult time understanding how to apply a viewpoint and view for the design document. Since we are planning on using AngularJS and JSON my plan is to get familiar using these tools. 
