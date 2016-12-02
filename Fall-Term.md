@@ -5,5 +5,5 @@
 ### [Week 7](https://github.com/ernstsh/capstone/wiki/Fall-Week-7)
 ### [Week 8](https://github.com/ernstsh/capstone/wiki/Fall-Week-8)
 ### [Week 9](https://github.com/ernstsh/capstone/wiki/Fall-Week-9)
-### Week 10
+### [Week 10](https://github.com/ernstsh/capstone/wiki/Fall-Week-10)
 
