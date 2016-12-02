@@ -1,0 +1,1 @@
+This week we were able to finish our design document and also get our client's signature on time. The plan for this weekend is to finish the PowerPoint on Saturday and record each persons section on Sunday. On Monday we will piece together each person's parts to finish the assignment and over the weekend we will also finish our document for our progress report. 
