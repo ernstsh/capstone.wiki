@@ -1,0 +1,3 @@
+This week was spent finalizing the Design Document. A particular issue we had with finalizing the document was understanding the format of the IEEE standard. We believe we were able to understand it well enough to complete our document.
+
+Over the weekend we will work together on the progress report. I will be working on the pieces of it related to what I have worked on during the term as well as the pieces that were group efforts.
