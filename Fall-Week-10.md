@@ -1,1 +1,1 @@
-### [Javier Fall Week 10](https://github.com/ernstsh/capstone/wiki/Javier-Fall-Week-10)
+### [Javier Fall](https://github.com/ernstsh/capstone/wiki/Javier-Fall-Week-10)
