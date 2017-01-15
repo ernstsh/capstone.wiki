@@ -1,0 +1,2 @@
+This week I contacted Central Services as we had not heard from them. Our ticket had been lost. They told us that we can work on a LAMP stack and extend the preexisting domain for the STEM Academy. This means that the code would be done in php and mysql. There is nothing inherently wrong with this. We also established a weekly meeting with our client for Tuesday at 9 am. The next steps are creating the website through Central Services.
+
