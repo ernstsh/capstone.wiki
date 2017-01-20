@@ -1,3 +1,3 @@
-### Kyle Nichols
-### Shannon Ernst 
-### Javier Franco 
+### Kyle 
+### Shannon 
+### Javier 
