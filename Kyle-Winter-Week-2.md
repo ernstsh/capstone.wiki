@@ -1,1 +1,3 @@
-Weekly update goes here 
+This week I created the initial setup of our web page and handed it off to the others to create their pages, starting with some basic templates and functionality. Currently, most links go to blank pages, though the page for adding questions and surveys allows for filling in survey text, but cannot save anything or do more than one question. 
+
+Our team also met with our client this week to start our weekly meetings and also to update them on what our plan is moving forward. We should them our current progress on the web pages.
