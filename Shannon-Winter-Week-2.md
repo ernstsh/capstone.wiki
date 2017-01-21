@@ -1,1 +1,1 @@
-Weekly update does here 
+This week we met with our client to show a basic mock of what we are doing for the web app. We are going to continue working primarily in html for the moment. Central Services says we can do the LAMP stack which is what we are going to go with. Goals for the coming week is to have a better html frame work so we can illustrate the flow of the program to the client. We will then work on functionality. 
