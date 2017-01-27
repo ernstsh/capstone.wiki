@@ -1,6 +1,6 @@
 ###[Week 1](https://github.com/ernstsh/capstone/wiki/Winter-Week-1)
 ###[Week 2](https://github.com/ernstsh/capstone/wiki/Winter-Week-2)
-###Week 3
+###[Week 3](https://github.com/ernstsh/capstone/wiki/Winter-Week-3)
 ###Week 4
 ###Week 5
 ###Week 6
