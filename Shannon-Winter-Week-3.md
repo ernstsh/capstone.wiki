@@ -1,0 +1,1 @@
+This week I started implementing functionality for adding questions to the survey. Over the weekend I'm going to continue working on this as well as implementing preview survey. I need to call Ideal Logic to figure out how to export enrollments. We meet with our client again next week.
