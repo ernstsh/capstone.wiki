@@ -1,0 +1,3 @@
+This week I updated the database to include a Camp table based on discussing the organization of the database and their needs with the client. Some other modifications have also been made to other tables based on this change or demographic information that was missing.
+
+This weekend and early next week I plan on getting code written to take JSON objects and convert that into a SQL query, as well as create the code to take a SELECT query result and turn it into a useful (probably JSON) object. This will provide the basic functionality for interaction with the database from the rest of the service.
