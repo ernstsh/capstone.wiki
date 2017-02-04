@@ -1,0 +1,1 @@
+This week I implemented the beginnings of survey creation. I have constructed the json and can generate questions dynamically and create surveys. I still need to be able to recall surveys, save and edit preexisting ones. I still need to call Ideal Logic. We met with our client this week to demo and provide updates. All is going well. 
