@@ -1,0 +1,1 @@
+This week I wrote the basic code for adding to the database and selecting from a database. This is currently using hard-coded table entries while Shannon was setting up the JSON creation that I will parse from.
