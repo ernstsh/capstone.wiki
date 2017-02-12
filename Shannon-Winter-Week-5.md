@@ -1,0 +1,1 @@
+This week we contacted central services to get the sub domain. We are working on getting php working for posting json. We sketched a query structure with the client. This coming week we will do the progress report and wrap up alpha with successful php posts.
