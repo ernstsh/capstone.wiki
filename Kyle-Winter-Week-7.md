@@ -1,0 +1,3 @@
+This week, once Shannon had fixed the bug with the JSON POST, I started back on writing the code to parse the JSON for information to insert to the database. Shannon was able to get insertion into the database on her end. I couldn't quite replicate this due to an issue with file paths in my public_html/ directory when I used her code, but this is not a pressing issue once we have this on one website.
+
+I have written the code to parse the Surveys and Questions. 
