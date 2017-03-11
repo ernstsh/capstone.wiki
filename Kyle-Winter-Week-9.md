@@ -1,0 +1,1 @@
+This week we implemented adding students to the database through Enrollment. On the add camp page, a CSV file can be uploaded and student names are parsed from there for storage in the Responder table. In addition, the Camp table is now updated with the pre or post survey ID when the Camp is selected in survey generation.
