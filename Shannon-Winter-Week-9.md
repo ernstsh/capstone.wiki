@@ -1,0 +1,1 @@
+I was away in Seattle at a conference. My contributions this week were minimal and centered around working with Central Services on hosting. 
