@@ -1,0 +1,3 @@
+This week I worked on creating the poster, writing the pieces on my involvement in the project and about me.
+
+On the implementation of our project, I updated the database's Question table to just contain the ID, the type, and to store information on the question, created an obj_string to store a string representation of the JSON object for questions. This will more easily store the questions and answers for all three types, as their structure is variable.
