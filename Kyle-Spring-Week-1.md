@@ -1,0 +1,3 @@
+This week, on Monday, I helped Shannon with finalizing the survey taking component of our project.
+
+I also made several changes to the database structure. The Camp table now contains an enrollment array of Responder IDs for students enrolled in the camp. This change is also reflected by updating the addCamp.php page to do this when uploading enrollment CSV files. The Responder table was updated with new demographic information: ethnicity, race, free or reduced lunch status, and the highest level of education one of their guardians obtained. This demographic information comes from STEM Academy's demographic surveys on IdealLogic and is important to how they collect data.
