@@ -1,0 +1,1 @@
+This week I worked primarily on the editing and revising the poster to get it into a working form for our final submission. I also got the signatures from my client and teammates.
