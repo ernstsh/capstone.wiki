@@ -2,7 +2,7 @@
 ### [Week 2](https://github.com/ernstsh/capstone/wiki/Spring-Week-2)
 ### [Week 3](https://github.com/ernstsh/capstone/wiki/Spring-Week-3)
 ### [Week 4](https://github.com/ernstsh/capstone/wiki/Spring-Week-4)
-### Week 5
+### [Week 5](https://github.com/ernstsh/capstone/wiki/Spring-Week-5)
 ### Week 6
 ### Week 7
 ### Week 8
