@@ -1,0 +1,1 @@
+This week not much occurred. The code freeze was met perfectly fine. We got some feedback from our client on a minor bug that did not effect code freeze. We will be working between now and the end of term to move everything over to Central Services. The poster for Expo was submitted on time. Everything is coming together nicely. 
