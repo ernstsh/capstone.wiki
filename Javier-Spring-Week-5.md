@@ -1,0 +1,1 @@
+This week not a lot happened. We had a meeting to discuss where we are in our project and decided that we are meeting the up coming week to transfer the web pages to central services. I'm hoping that we get more feedback from the clients, so that we make any changes to the webpages to meet their needs and also to fix any bugs that they find.
