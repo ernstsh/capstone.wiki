@@ -1,0 +1,1 @@
+I met with my team on Wednesday to evaluate where we are at. As far as my work toward Capstone this week, I was only able to work on the WIRED interview.
