@@ -1,0 +1,1 @@
+This week I contacted our client to set up a meeting to transfer the project. I am yet to hear back. I also set up our mid term progress report document and the slides. Next week is expo. We need to create a video demo to run of our product at expo. We are also transferring things to the Central Services web space right now. 
