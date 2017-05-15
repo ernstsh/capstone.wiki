@@ -1,0 +1,1 @@
+This week our group met up to transfer our code to central services. Shannon set up our PowerPoint and progress report document, so that we can work on it during the weekend. While Shannon worked on doing this me and Kyle worked on fixing the csv issue that our client pointed out. During the weekend we will record our videos and finish writing up our progress report. 
