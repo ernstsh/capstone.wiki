@@ -1,0 +1,1 @@
+This was expo week. We finished the mid term report. We presented our poster at expo and met with the public. We are waiting to hear back from our client on a meeting time to hand over the project. 
