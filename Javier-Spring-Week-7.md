@@ -1,0 +1,1 @@
+This week was expo. Everything went well and everyone in the group 
