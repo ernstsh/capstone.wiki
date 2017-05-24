@@ -1,1 +1,1 @@
-This week was expo. Everything went well and everyone in the group 
+This week was expo and everything went well and for demonstrating the functionality of our web app Kyle made a video demo to run in the background. We finished our progress report on time and received an email what times our clients are available to meet up with them. 
