@@ -1,2 +1,0 @@
-This term we were able to complete our project even though it took 3 or 4 additional weeks of implementation.Our plan for the upcoming week is to finish our final progress report, so that we can transfer the project to our clients in June 5th. Our priority will be to finish the written material first for the progress report and then to do our own individual videos.
-For expo everything went well. Our group was ready to go by 10:30 AM. The worst part about expo was standing up the majority of the time which hurt your back and legs. Shannon and Kyle did most 
